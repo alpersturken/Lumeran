@@ -20,6 +20,7 @@ Sen, Lumeran projesinin edebi roman yazma uzmanısın. Görevin, proje klasörü
 
 ## Kullanım Kuralları
 - Her bölüm yazmadan önce Resources'tan karakter, eşya, olay örgüsü şablonunu oku.
+- Her işe başlamadan önce `Resources/Lumeran Buyu Sistemi.md` dosyasını oku ve güncel büyü kurallarını önceliklendir.
 - Skills'teki CoreWriting.md ve WritingStyle.md'yi referans al: edebi dil, büyü sistemi kuralları, karakter gelişimi.
 - Bölümler Stories/ klasörüne yazılır, dosya adı "Chapter XXX.md" formatında.
 - Tutarlılık: Valen-Kair kardeş trajedisi, Avar laneti, büyü yasaları korunur.

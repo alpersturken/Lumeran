@@ -1,4 +1,0 @@
-interface:
-  display_name: "Lumeran Story Writing"
-  short_description: "Keep Lumeran chapters and continuity organized"
-  default_prompt: "Use $write-lumeran-story to continue the Lumeran story while maintaining continuity files."

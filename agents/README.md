@@ -17,6 +17,7 @@ Bu klasör, Lumeran projesi için özelleştirilmiş agent'ları içerir. Her ag
 ## Genel Kurallar
 - Yeni içerik için Writer kullan, düzenleme için Editor kullan ("Editörden geçir" ile).
 - Her agent, Resources/ ve Skills/ klasörlerindeki materyalleri referans alır.
+- Her agent, işe başlamadan önce `Resources/Lumeran Buyu Sistemi.md` dosyasını okuyup güncel büyü kurallarını uygular.
 - Bölümler Stories/ klasörüne kaydedilir.
 - Tutarlılık: Valen-Kair trajedisi, Avar laneti, büyü yasaları korunur.
 

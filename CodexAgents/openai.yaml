@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Lumeran Agents"
+  short_description: "Writer and editor agents for Lumeran prose"
+  default_prompt: "Use $CodexLumeranWriter or $CodexLumeranEditor for Lumeran story writing and editing."

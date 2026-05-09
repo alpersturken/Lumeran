@@ -62,6 +62,64 @@ Let important lines breathe. Do not bury strong dialogue or physical turns under
 
 Use compact atmospheric verbs when appropriate.
 
+When two adjacent short sentences express one continuous observation or reaction, prefer joining them if the cut creates a stiff rhythm.
+
+Prefer:
+
+> Buna ihtiyacı yoktu, henüz.
+
+over:
+
+> Buna ihtiyacı yoktu. Henüz değil.
+
+Prefer:
+
+> Kair bunu duydu ama duymamış gibi yaptı.
+
+over:
+
+> Kair bunu duydu. Duymamış gibi yaptı.
+
+When a body detail and its immediate visual result belong to the same beat, keep them together.
+
+Prefer:
+
+> Kair avucunu salladı, deri kızarmıştı.
+
+over:
+
+> Kair avucunu salladı. Deri kızarmıştı.
+
+When a pronoun could point too loosely to a prior gesture, name the referent.
+
+Prefer:
+
+> Sonra uzatılan eli tuttu.
+
+over:
+
+> Sonra eli tuttu.
+
+When contrasting two interpretations of the same detail, make the contrast grammatically explicit instead of relying on two clipped fragments.
+
+Prefer:
+
+> Normal biri için kötü bir duruş. Valen içinse bir yem.
+
+over:
+
+> Normal biri için kötü duruş. Valen için yem.
+
+When a metaphorical tactical line becomes too aphoristic, ground it in character choice or necessity.
+
+Prefer:
+
+> Çünkü bazen yem de olsa devam etmek gerekirdi.
+
+over:
+
+> Çünkü bazen yem de yenirdi.
+
 Preferred example:
 
 > Çıtırtı avluda yankılandı.

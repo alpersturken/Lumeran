@@ -1,0 +1,535 @@
+=== PAGE 1 ===
+LUMERAN
+ Roman Şablonu - Güncel v3
+ Karakter Odaklı Güncelleme + Mevcut Büyü Sistemi
+Öğe
+Güncel karar
+Dünya / diyar
+Lumeran
+Abi
+Valen
+Kardeş
+Kair
+Sevgili
+Sera
+Lanet kelimesi
+Avar
+Nadir ateş büyüsü
+Kızıl Çekirdek / Crimson Core
+Anlatım
+Üçüncü tekil şahıs; çoğunlukla Kair’e yakın anlatım
+Ton
+Başta sıcak, gündelik ve gerçekçi; sonra büyünün tehlikeli yüzü açılır
+Bu belge son büyü sistemi kararlarını korur ve son karakter kararlarıyla Valen - Kair eksenini
+günceller. Özellikle Valen’in sıcak ama mesafeli kişiliği, içsel üstünlük duygusu, insanlığa inancı,
+emeğine saygısızlığa verdiği tepki, Kair ile çocukluk bağı ve tekrar eden kardeş cümlesi bu sürümde
+işlenmiştir.
+
+
+=== PAGE 2 ===
+Lumeran Roman Şablonu - Güncel v3
+Sayfa 2
+İçindekiler
+1. Romanın çekirdeği
+2. Ana karakterler - güncel profil
+3. Valen ve Kair ilişkisi
+4. Sera ve profesörün işlevi
+5. Lumeran dünyası ve toplumsal ton
+6. Büyü sisteminin temel yasaları
+7. Büyü yapma mekaniği
+8. Valen’in özel büyü tekniği
+9. Zor büyü alanları ve sınırlar
+10. Onaylı önemli büyüler
+11. Avar laneti ve Kair’in bozulması
+12. Olay örgüsü şablonu
+13. Final ve kapanış duygusu
+14. Yazım notları ve sahne fırsatları
+
+
+=== PAGE 3 ===
+Lumeran Roman Şablonu - Güncel v3
+Sayfa 3
+1. Romanın çekirdeği
+Romanın merkezinde iki kardeşin trajedisi vardır. Valen, Lumeran’ın en parlak büyü uzmanlarından biri; Kair ise
+kıtaca tanınan, sevilen ve fiziksel olarak olağanüstü bir atlettir. Kair dışarıdan başarılı görünür, fakat kendisini
+Valen’in yanında “basit” hisseder. Avar laneti bu yarayı büyütür.
+Asıl trajedi, Kair’in kötü biri olarak başlamaması, aksine sevecen, toy, azimli ve sevilen biri olmasıdır. Lanet ona
+yalnızca zeka vermez; var olan eksiklik hissini, kıskançlığı ve anlaşılma arzusunu zehirli bir büyüklük arzusuna
+dönüştürür.
+Valen’in trajik kusuru zekasına ve kendi çözüm gücüne fazla güvenmesidir. Kair lanetlendiğinde onu devlete
+teslim etmek yerine “Ben hallederim” der. Bu karar sevgiyle alınır ama felaketi büyütür.
+Ana temalar
+
+Zeka insanı yüceltir mi, yoksa yalnızlaştırır mı?
+
+İlerleme her zaman bedel ister mi?
+
+Birini kurtarmakla onu durdurmak arasındaki çizgi nerede başlar?
+
+Kendini başkasına yetişmeye adamak insanı nerede yok eder?
+Romanın duygusal çekirdeği şu ters simetridir: Çocukken Valen, Kair’i dünyadan korudu. Finalde
+Valen, dünyayı Kair’den korumak zorunda kalır.
+2. Ana karakterler - güncel profil
+Karakter
+Rolü
+Dramatik işlevi
+Valen
+22 yaşında, dahi büyücü; devletle
+iş yapan, adı kapalı kapılar ardında
+dikkatle söylenen abi.
+Asıl trajik ana karakter. Zekasına güvenir, insanlığa
+inanır ama insanlara çoğu zaman yukarıdan bakar.
+Kardeşini kurtarmaya çalışırken geç kalır.
+Kair
+Ünlü atlet; meydanlarda adı
+bağırılan, halk tarafından sevilen
+kardeş.
+Romanın büyük kısmında yakın durulan bilinç.
+Başarılarına rağmen kendini Valen’in gölgesinde basit
+hisseder. Avar bu yarayı felakete dönüştürür.
+Sera
+Esnaf çocuğu, neşeli, büyüyü çok
+az kullanan sıradan biri.
+Kair’e normal insanların da mutlu olabileceğini
+gösterir. “Büyük olmak zorunda değilsin” fikrinin
+bedenselleşmiş halidir.
+Profesör
+Kardeşleri küçükken sokaktan
+kurtaran, Valen ile hafif rekabet
+içinde olan eski hoca figürü.
+Yalnızca kardeşler ilk kez insanların önünde kavga
+edince belirir. Valen’in kibirli güvenini dışarıdan açıkça
+görür.
+Valen - kişilik özü
+Valen sevdiği insanlara karşı daha sıcak, ince esprili ve korumacıdır; fakat asla laubali değildir. Onun sıcaklığı
+kontrolsüz bir samimiyet değil, seçilmiş insanlara gösterdiği dikkatli bir yakınlıktır. Kair’e karşı şaka yapabilir, onu
+kızdırabilir, küçük bir gülümsemeyle ortamı yumuşatabilir; fakat bunu asla ciddiyetini kaybederek yapmaz.
+Valen insanları içten içe çoğu zaman aşağı görür. Yeterince zeki, kendini geliştirmiş ve emeğiyle bir yere gelmiş
+insanları ayrı tutar. Buna rağmen insanlığa inancı tamdır. Tek tek insanlara çoğu zaman güvenmese de insanlığın
+ilerleyebileceğine inanır.
+Bu çelişki onu güçlü kılar: Valen insanlığı sever ama insanlara katlanmakta zorlanır. Hak etmeyenleri aşağılamaz,
+yardıma ihtiyacı olanlara eğer çok vakit veya kaynak kaybetmeyecekse yardım eder. Merhametsiz değildir; ancak
+merhameti bile ölçülü, hesaplı ve seçicidir.
+En önemli anlarda soğuk mantıkla karar alır. Bu onu duygusuz yapmaz. İnsani duyguları vardır ve özellikle
+sevdiklerine karşı bunları yer yer gösterir. Fakat kriz anında duygu, kararının önüne geçmez; bu da hem gücü
+hem trajedisidir.
+Valen’in gurur çizgisi
+
+
+=== PAGE 4 ===
+Lumeran Roman Şablonu - Güncel v3
+Sayfa 4
+Valen kişisel hakareti çoğu zaman önemsemez. Biri ona küfrederse bunu söyleyen kişinin seviyesini gösteren bir
+gürültü olarak görüp geçebilir. Fakat saygısızlığı ve özellikle emeğine hakareti cezalandırır. Onun gururu “bana
+kötü söz söyledin” düzeyinde değil; yıllarca verdiği emek, disiplin ve ciddiyetin hafife alınmasına bağlıdır.
+Valen’in cezalandırma biçimi çoğu zaman bağırmak ya da açık öfke değildir. Daha soğuk olabilir: bir cümleyle
+karşısındakini bilgisizliğiyle baş başa bırakmak, yardım etmeyi kesmek, itibarını incitmek ya da küçük ama
+kusursuz bir teknik hamleyle farkını göstermek. Valen öfkelendiğinde gürültülü biri değil, karar veren biridir.
+İç cümle önerisi: “Valen hakareti duymazdan gelebilirdi. Hakaret, çoğu zaman söyleyenin boyunu
+gösterirdi. Ama emeğine uzanan bir söz, başka şeydi. O zaman susması nezaket değil, hesap olurdu.”
+Kair - kişilik özü
+Kair sevecen, herkes tarafından sevilen, azimli ve hâlâ toy bir karakterdir. Halk onu görür, tanır, bağırır, alkışlar.
+Kair’in başarısı görünür ve kutlanabilirdir. Fakat Kair’in yarası tam burada başlar: herkes onu başarılı görürken o
+kendisini Valen’in yanında basit hisseder.
+Kair’in Valen’e hayranlığı kıskançlıkla başlamaz. Çocuklukta sokaklardan beri Valen onun güvenlik duygusudur.
+Valen onu korumuş, kollamış ve daha çocukken bile doğuştan gelen zekasıyla büyüyü iyi kullanmıştır. Kair’in “Bir
+gün seni yakalayacağım” cümlesi bu yüzden hem sevgi hem özlem hem de gizli bir yara taşır.
+Kair’in trajedisi şudur: Zaten seviliyordu, zaten değerliydi, zaten yeterliydi. Ama kendine Valen’in ölçüsünden
+bakmaya çalıştığı için bunu göremedi. Avar ona Valen’e yetişme fırsatı gibi görünür; aslında Kair’in Kair olabilme
+ihtimalini elinden alır.
+3. Valen ve Kair ilişkisi
+Kardeşlerin ilişkisi baştan düşmanlık üzerine değil, sevgi üzerine kurulmalıdır. Okur ilk bölümlerde bu iki kardeşin
+birbirini gerçekten sevdiğini hissetmelidir. Trajedi, sevgisizlikten değil, sevgi içindeki görünmez dengesizlikten
+doğar.
+Valen’in konumu
+Kair’in konumu
+Dramatik sonuç
+Öğreten, düzelten, koruyan,
+açıklayan.
+Öğrenen, düzeltilen, korunan,
+yetişmeye çalışan.
+Kair kendisini sürekli Valen’in
+ölçüsüne göre tartar.
+Kapalı odalarda ihtiyaç duyulan
+dahi.
+Meydanlarda sevilen atlet.
+Birinin değeri sessiz otoriteden,
+diğerinin değeri görünür sevgiden
+gelir.
+Soğuk kararlar alabilir.
+Daha sıcak, bedensel ve duygusal
+tepki verir.
+Finalde Valen durdurur, Kair taşar.
+Tekrar eden cümle
+Kair: “Bir gün seni yakalayacağım.”
+Valen: “Sen kendinin en iyisi olsan yeter, diğerleri ile kıyasın öylesine bir laftan ibaret.”
+Valen’in niyeti sevgi doludur. Kair’e kendisini başkasıyla kıyaslamamasını söylemek ister. Fakat Kair’in yarası bu
+cümleyi başka türlü duyabilir: “Beni yakalayamazsın, kendi sınırında kal.” Bu yanlış duyma roman boyunca büyür.
+Toplumsal karşıtlık cümlesi
+“Kair’in adını meydanlarda bağırırlardı; Valen’in adını ise kapalı kapıların ardında dikkatle
+söylerlerdi. Biri seviliyordu. Diğerine ihtiyaç duyuluyordu.”
+Bu cümle iki kardeşin toplumdaki yerini erken kurmak için çok güçlüdür. Kair’in görünür sevgisi ve Valen’in sessiz
+gerekliliği arasındaki fark, ikisinin birbirine bakışını da etkiler. Kair Valen’in zekasına özenir; Valen ise Kair’in seviliş
+biçimini kıskanmak zorunda değildir ama onu hiç yaşamamıştır.
+4. Sera ve profesörün işlevi
+Sera
+
+
+=== PAGE 5 ===
+Lumeran Roman Şablonu - Güncel v3
+Sayfa 5
+Sera büyüyü neredeyse kullanmayan, çok minimal gündelik büyüler dışında bu dünyanın “devler” yarışına
+katılmayan biridir. Güzel, sıcak, hayattan keyif alan ve esnaf çocuğu olan Sera, Kair’e normal insanların da mutlu
+olabildiğini gösterir.
+Sera zamanında hiçbir şeyde çok iyi olmadığı için kendisini yetersiz hissetmiş, fakat bu hissi aşmıştır. Bu yüzden
+Kair’in içindeki eksiklik duygusunu sezebilir. Onun fikri şudur: Büyük olmak zorunda değilsin; şu halinle de
+sevilebilirsin.
+Kair ilk cinayetini işlemeden önce Sera onda bir sorun olduğunu söyler ve ne olduğunu anlamaya çalışır.
+Tartışırlar. Valen cinayeti örtbas ettikten sonra Sera, Valen’e gelip “onda bir sıkıntı var” konuşmasını yapar.
+Zamanla Kair’den korkmaya başlar ama onu sevmeyi ve yardım etmeye çalışmayı bırakmaz. Finalde ölürken bir
+şey söyleyemez.
+Profesör
+Profesör yalnızca kardeşler ilk defa insanların önünde kavga ettiğinde ortaya çıkmalıdır. Böylece hikayeyi erken
+kalabalıklaştırmaz, fakat doğru anda Valen’in kusurunu dışarıdan görünür kılar. Durumu sorgular, yardım etmeye
+çalışır, Valen tarafından “Ben hallediyorum” diye geçiştirilir.
+Profesör Valen’i kendisiyle eş, hatta daha büyük potansiyele sahip biri olarak görür. Bu yüzden eleştirisi kıskançlık
+değil, tanımanın verdiği hayal kırıklığıdır. Valen’e söyleyebileceği temel fikir: “Sen insanlığı seviyorsun, Valen. Ama
+insanlara katlanamıyorsun.”
+5. Lumeran dünyası ve toplumsal ton
+Lumeran orta çağ seviyesinde, belki biraz daha ileride, fakat modern bilimsel ve endüstriyel düzene ulaşmamış
+bir dünyadır. Büyü gündelik hayatın içindedir; buna rağmen toplum büyüyü modern fizik terimleriyle değil, akış,
+yoğunluk, nefes, sıcaklık, ağırlık, direnç, bağ ve denge gibi kavramlarla anlar.
+Başlangıçta Lumeran sıcak, canlı ve gündeliktir. Kair’in kasabaya inmesi, pazardaki esnaf, Sera’nın babasıyla
+atışmaları, insanların küçük büyülerle işlerini kolaylaştırması okura yaşanabilir bir dünya hissi verir. Roman
+ilerledikçe aynı dünyanın büyü yüzünden ne kadar tehlikeli olabileceği açığa çıkar.
+Sosyal büyü zemini
+
+Büyü tüm canlıların yaşamında temel bir enerji işlevi görür; hücreler büyüyü depolar ve kullanır.
+
+Hayvanlar da basit büyüsel davranışlar gösterebilir; insanlarda bu yeti beyindeki özel bir bölümle gelişmiştir.
+
+İnsanlar büyü yaptıkça büyü havuzlarını ve yenilenme hızlarını kas gibi geliştirebilir.
+
+Büyüsü tamamen tükenen birinin normal şartlarda tamamen dolması yaklaşık bir gün sürer.
+
+Uzman büyücüler toplumda asker, komutan, araştırmacı, danışman ve devlet görevlisi olarak büyük prestij taşır.
+6. Büyü sisteminin temel yasaları
+Büyü, madde ile enerji arasında bir varoluşa sahiptir. Bu yüzden hem depolanabilir, hem akabilir, hem
+harcanabilir, hem de madde veya enerji süreçlerini yönlendirebilir. Ancak büyü yoktan var etmez; yalnızca var
+olan şeyi dönüştürür, hızlandırır, yavaşlatır, düzenler veya yönlendirir.
+Yasa
+Anlamı
+Yoktan var etme yoktur.
+Ateş, buz, itki veya ışık doğrudan yoktan yaratılmaz; var olan madde/enerji
+düzenlenir.
+Her büyü kaynak ister.
+Kaynak kişinin büyü havuzu, canlı dokuda depolanmış büyü veya nadir
+lütuflar olabilir.
+Her büyü model ister.
+Büyücü etkilemek istediği şeyi zihninde kurmalıdır. Bilgi arttıkça israf azalır.
+Her büyü yönlendirme ister.
+Büyü akışı hareket, odak, nefes ve beden düzeniyle sabit tutulur.
+Mesafe maliyeti artırır.
+Etki, ters kareye benzer biçimde mesafeyle hızla zayıflar. Mesafe iki katına
+çıkarsa aynı etki yaklaşık dört kat zorlaşır.
+
+
+=== PAGE 6 ===
+Lumeran Roman Şablonu - Güncel v3
+Sayfa 6
+Yasa
+Anlamı
+Canlı bedenler dirençlidir.
+Canlıların kendi büyü düzeni dış müdahaleye direnir. Bu yüzden bedeni
+doğrudan değiştirmek zordur.
+Süre ve hassasiyet pahalıdır.
+Bir şeyi anlık itmek kolay; havada tutmak, hassasça çevirmek veya canlı
+dokuyu onarmak zordur.
+Yazarın mantığı / karakterlerin dili
+Yazarın arka plan mantığı
+Lumeran insanının söyleyiş biçimi
+Isı, maddenin iç hareketiyle ilgilidir.
+Havanın sıcaklığını uyandırmak; kuru nefesi sıkıştırmak.
+Basınç ve hacim değişimi alevi tetikleyebilir.
+Alevin doğacağı boşluğu sıkmak.
+Kuvvet uygulamak hareket doğurur.
+Ağırlığın yönünü değiştirmek; itki vermek.
+Canlı beden karmaşık bir biyolojik sistemdir.
+Bedenin kendi düzeni vardır; dış büyüyü kolay kabul
+etmez.
+Manyetik alan benzeri etki metal üzerinde
+kullanılabilir.
+Demirin çağrılması, metalin çekime cevap vermesi.
+7. Büyü yapma mekaniği
+Hareket gerekliliği
+Büyü yapmak için belirli el, kol, parmak, omuz, nefes veya beden hareketleri gerekir. Bu hareketler evrensel
+değildir; kişi bir büyüyü öğrenirken büyü ile hareket arasındaki bağı kendisi belirler. Hareket, büyünün dış
+dünyadaki zorunlu işareti olduğu kadar zihindeki yönlendirme kilididir.
+Bir büyü bir okulda, ustadan çırağa veya askerî eğitimde öğretilmişse hareketleri standartlaşır. Böyle büyüler
+dışarıdan tanınabilir. Birisi büyü yaparken diğerleri bunu görebilir; yaygın veya öğretilmiş büyülerin ne olduğu
+kolayca anlaşılabilir.
+Büyü sezisi
+Büyücüler büyüyü sezebilir. Bu duyu, büyüye hakimiyet arttıkça gelişir. Acemi biri yalnızca yakın ve yoğun büyüyü
+hisseder; eğitimli büyücü yön ve yoğunluğu ayırt eder; usta biri büyünün nasıl şekillendiğini sezebilir. Valen gibi
+biri, büyünün amacını tamamlanmadan tahmin edebilir.
+Sezgisel ve mantıksal büyü
+Sezgisel büyü, kişinin atalarından, kültüründen ve bedensel alışkanlığından gelen büyüdür. Hızlı, doğal ve
+sınırlıdır. Mantıksal büyü ise doğayı, maddeyi, sıcaklığı, basıncı, ağırlığı ve büyü akışını anlayarak yapılan büyüdür.
+Daha zor, daha esnek ve daha tehlikelidir.
+Kair başlangıçta beden merkezli sezgisel büyülerde iyidir: denge, hafif adım, sıçrama desteği, kavrayış
+sıkılaştırma. Valen ise mantıksal büyüde olağanüstüdür; aynı sonucu başkalarından daha az büyüyle alır.
+8. Valen’in özel büyü tekniği
+Valen’in eşsiz yeteneği, beynini olmayan uzuvları varmış gibi algılamaya zorlayabilmesidir. Örneğin sırtında ikinci
+bir çift kol varmış gibi hissedebilir. Bu hayali kollarla büyü hareketlerini zihninde yapar; dışarıdan ise hiç hareket
+etmiyormuş gibi görünür.
+Bu teknik Valen’i okunması zor bir büyücü yapar. Rakipler onun görünen ellerine bakarak büyüsünü tahmin
+edemez. Üstelik normal bir insan aynı anda en fazla iki büyüyü yönlendirebilirken, Valen hayali uzuvlarla daha
+fazla büyü kanalını kısa süreli taşıyabilir.
+Bedeli ve sınırı
+Valen bir hayali uzva en fazla yaklaşık on saniye odaklanabilir. Bu sürenin ötesinde beyni gerçek beden ile
+algılanan beden arasındaki çelişkiyi fark eder. Sırtında olmayan bir şey kıpırdıyor, derisinin altında yanlış bir uzuv
+
+
+=== PAGE 7 ===
+Lumeran Roman Şablonu - Güncel v3
+Sayfa 7
+duruyor, onu koparması gerekiyormuş gibi iğrenç ve gıcık bir his oluşur.
+Bu sınır Valen’i yenilmez yapmaz; kısa, kesin ve hesaplı hamlelerde olağanüstü kılar. On saniyeyi aşan her
+kullanım bedensel ve zihinsel tiksinti yaratır.
+Valen’in gençliği
+Valen ne kadar zeki ve yetenekli olursa olsun hâlâ 22 yaşında bir gençtir. Her alanda mutlak usta değildir.
+Özellikle başka büyücülerin algısını bozma gibi nadir ve zor tekniklerde iyi bir noktadadır ama hâlâ
+öğrenmektedir. Bu detay onu inandırıcı ve dramatik açıdan daha kullanılabilir kılar.
+9. Zor büyü alanları ve sınırlar
+Alan / sınır
+Güncel karar
+Telekinezi
+Zordur. Bir nesneye sürekli ve dengeli kuvvet uygulamak mesafe, denge, kütle
+ve odak ister. Küçük itki yaygın; gerçek taşıma uzmanlık ister.
+Metal Çekimi
+Telekineziye ek olarak manyetik alan benzeri etkilerle metal hareket ettirilebilir.
+Büyük kütleler ve çok sayıda parça hâlâ zordur.
+İyileştirme
+Zaman, yüksek odak ve iyi tıp bilgisi ister. Lumeran’ın tıp bilgisinin ötesindeki
+müdahaleler yapılamaz.
+Ağrı bastırma
+Yapılamaz. Fazla karmaşık ve Lumeran’da gerekli bilgi bilinmiyor.
+İyileştirme acısı
+İyileştirme bedenin doğal onarımını hızlandırdığı için normalden çok daha fazla
+acı verir. Ağrı bastırılamaz.
+Soğutma
+Zordur. Isı yok edilemez; başka yere aktarılmalıdır.
+Görünmezlik
+Yoktur. Işıkla göz kamaştırma veya gölge etkileri olabilir, fakat tam görünmezlik
+yok.
+Rün / sigil
+İlk kitapta büyü depolayan veya kullanan rün, sigil, otomatik düzenek yok.
+Büyü engelleme
+Bir büyücünün büyü yapmasını engellemenin ana yolu, onun etrafında rastgelelikten oluşan kaotik bir büyü alanı
+yaratmaktır. Bu alan hedefin büyü algısını bozar, kendi büyü akışını net sezmesini engeller, hedefle kurduğu bağı
+karıştırır ve odaklanmasını zorlaştırır.
+Bu teknik çok fazla büyü enerjisi ve çok yüksek odak gerektirir. Nadir ve zordur. Valen bu konuda fena değildir
+ama hâlâ öğrenmektedir. Kair’e karşı tamamen durdurucu değil, onun zihnini daha da karıştıran ve
+sabırsızlaştıran bir etki yaratabilir.
+10. Onaylı önemli büyüler
+Kızıl Çekirdek / Crimson Core
+Kızıl Çekirdek yalnızca birkaç kişinin yapabildiği nadir bir ateş büyüsüdür. Büyü enerjisi bir alev küresine
+sıkıştırılır; büyücü bu kürenin stabilitesini koruyarak hedefe ulaştırır ve hedefte bilinçli şekilde dengesizleştirir.
+Patlamanın büyüklüğü, çekirdekte depolanan büyü enerjisine bağlıdır.
+Büyünün zorluğu üç noktadadır: büyü enerjisini sıkıştırmak, küreyi stabil tutmak ve mesafe arttıkça kontrolü
+kaybetmemek. Yanlış yapılırsa küre erken patlayabilir, dağılabilir veya büyücünün yakınında felakete yol açabilir.
+Onaylanan ateş dışı menzilli büyüler
+Büyü
+Mantığı
+Etkisi / sınırı
+Basınç Mızrağı
+Havayı dar ve yoğun bir hat halinde
+sıkıştırır.
+Delici/darbeleyici basınç, nefes kesilmesi,
+kaburga çatlaması, geriye savrulma.
+Mesafede hattı korumak zordur.
+
+
+=== PAGE 8 ===
+Lumeran Roman Şablonu - Güncel v3
+Sayfa 8
+Büyü
+Mantığı
+Etkisi / sınırı
+Taş Zıpkını
+Küçük bir taş veya sivri taş parçasına ilk itki
+verip fiziksel mermi gibi fırlatır.
+Delici/kırıcı hasar. Yoktan taş yaratmaz;
+uygun mermi gerekir. Gerçek telekineziden
+daha kolaydır.
+Ses Çatlağı
+Havada kısa ve sert bir basınç titreşimi
+oluşturur.
+Kulak çınlaması, sersemlik, denge kaybı,
+büyü odağı bozulması. Hassas hedefleme
+ister.
+Ağır Hava
+Hedefin çevresindeki havayı kısa süreli
+yoğunlaştırır/sıkıştırır.
+Nefes kesilmesi, hareket yavaşlaması,
+panik, odak kaybı. Uzun süre sürdürmek
+çok maliyetlidir.
+Metal Çekimi
+Metal nesneleri telekineziye ek olarak
+manyetik alan benzeri etkilerle çeker veya
+saptırır.
+Kılıç, zırh parçası, miğfer, metal mermi ve
+bağlantılar etkilenebilir. Büyük kütleler zor.
+Su Kamçısı
+Ortamdaki suyu ince ve hızlı bir hat halinde
+savurur.
+Darbe, yüz/göz yaralanması, denge bozma.
+Su kaynağı gerekir; yoktan su yaratmaz.
+11. Avar laneti ve Kair’in bozulması
+Avar laneti, kişiye hızlı bir zeka artışı verir. İlk başta bu bir lanet değil, armağan gibi görünür. Kair büyüyü daha
+hızlı kavrar, Valen’e yaklaşmış hisseder, Sera’yla daha derin konuştuğunu sanır. Fakat lanet kısa sürede algıyı,
+egoyu, uykuyu ve insanlarla ilişki kurma biçimini bozar.
+Aşama
+Belirti
+Sahne etkisi
+1. Tatlı üstünlük
+Kair, Sera’nın cümlelerini daha
+bitirmeden tamamlar.
+Başta romantik ve tatlı görünür; sonra Sera için
+rahatsız edici hale gelir.
+2. Teknik sıçrama
+Valen’i şaşırtacak kadar güçlü veya
+doğru bir büyü yapar.
+Hemen ardından birkaç saniye boşluğa dalması ilk
+korkutucu işarettir.
+3. Sosyal
+sertleşme
+Kasabada bir satıcının yalanını
+gereksiz sertlikle açığa çıkarır.
+Okur Kair’in doğruyu görse bile merhameti
+kaybettiğini fark eder.
+4. Uykusuzluk ve
+görü
+Gözünü kapattığında kontrolsüz hayal
+gücünün küçük sanrı benzeri görüleri
+belirir.
+Zekanın bedeli başlar; zihin dinlenemez.
+5. İnsanlardan
+kopuş
+İnsanlar yavaş, aptal ve sıkıcı görünür;
+eski zevkler basit gelir.
+Kair artık sevildiği dünyayla bağını kaybeder.
+6. İlk cinayet
+Bir komşu Kair’i över ama Valen’in
+zekasını daha büyük över.
+İyi niyetli bir övgü Kair’in yarasını açar ve ahlaki
+kopuş gerçekleşir.
+İlk cinayet tetikleyicisi
+Öldürülen kişi kötü niyetli olmamalıdır. Antrenman seslerini duymuş, Kair’in fiziksel atikliğini içtenlikle övmüş,
+ardından Valen’in büyü yeteneğini ve zekasını daha büyük bir hayranlıkla anmış biri olmalıdır. Kair tam da bu
+yüzden kırılır. Övgü bile sonunda Valen’e varıyorsa, Kair’in gözünde kendi değeri yine eksilmiş olur.
+12. Olay örgüsü şablonu
+Açılış
+Roman Valen ve Kair’in eğitim sahnesiyle açılır. Kair fiziksel yeteneğine güvenir; Valen ise neredeyse efor sarf
+etmeden büyüyle onu yener. Bu sahne romanın ana fikrini erken kurar: Kair güçlüdür, ama Valen’in dünyasında
+yalnızca güç yetmez.
+Gündelik dünya ve Sera
+Kair kasabaya iner, antrenmanlarına devam eder, insanların gündelik büyü kullanımlarını görürüz. Bu sırada
+Sera’yla tanışır. Sera, Kair’in devler dünyasının dışında sıradan insanların da mutlu olabildiğini gösterir.
+
+
+=== PAGE 9 ===
+Lumeran Roman Şablonu - Güncel v3
+Sayfa 9
+Avar taşı
+Kair ormanda antrenman yaparken Avar taşını bulur. Taş zekayla lanetlenmek isteyenin kelimeyi on kez
+söylemesini ister. Kair bunu lanet olarak değil, Valen’e yetişme fırsatı olarak görür. Böylece Avar’ı kabul eder.
+İlk hafta: armağan yanılsaması
+İlk günlerde lanet iyi görünür. Kair daha iyi anlar, daha iyi büyü yapar, Sera’yla daha parlak konuşur, Valen’e
+yaklaşmış hisseder. Fakat tatlı belirtiler yavaş yavaş rahatsız edici hale gelir.
+İkinci hafta: bozulma ve ilk cinayet
+Kair insanlardan sıkılmaya, onları yavaş ve basit görmeye başlar. Sera onun değiştiğini fark eder ve tartışırlar. İlk
+cinayetten sonra Valen bunu öğrenir ve örtbas eder. Kardeşini devlete teslim etmez; çünkü onu bir tehdit değil,
+kurtarılması gereken kardeşi olarak görür.
+Kamusal kavga ve profesör
+Kardeşler ilk kez insanların önünde kavga edince profesör ortaya çıkar. Durumu sorgular, yardım etmeye çalışır.
+Valen “Ben hallediyorum” diyerek onu geçiştirir. Profesör, Valen’in en büyük kusurunu yüzüne vurur: her şeyi
+kendi zekasıyla çözebileceğine inanması.
+Üçüncü hafta: seri cinayet efsanesi
+Kair evi terk eder ve bir seri katile dönüşür. Valen cinayetleri örtbas etmeye çalışır, Kair’i yakalayıp çözüm
+bulmaya uğraşır ama kardeşi kaçar. Halk katilin kim olduğunu bilmediği için onu bir yaratık, tanrısal ceza veya
+çıldırmış güçlü bir büyücü gibi anlatmaya başlar.
+Dördüncü hafta: olimpiyat / zirve
+Kıtadaki dost ülkelerin barışı göstermek için düzenlediği olimpiyat benzeri büyük etkinlik yaklaşır. Kair kendi
+lakabı yerine Avar kelimesini yazdırmayı planlar. Kalabalık bunu tezahürat ettiğinde lanetin yayılacağını ve kıtaya
+kaos getireceğini düşünür. Bu onun ego tatmininin zirvesidir.
+13. Final ve kapanış duygusu
+Valen, Kair’in planını anlar ve onu kalabalıktan uzaklaştırmaya çalışır. Fakat Kair saldırıyla karşılık verir. Savaş
+insanların görebileceği bir alana taşar. Güvenlikler karışır, insanlar kaçar, bazıları ölür. Sera da bu kaosun
+içindedir.
+Kair bir saldırı yapar; Valen saldırıdan çekilir ve Kair kendi saldırısıyla Sera’yı öldürür. Sera ölürken bir şey
+söyleyemez. Bu ani sessizlik, Kair’in son insani bağının da kopuşudur. Kair pişmanlıkla Sera’ya gitmek yerine suçu
+Valen’e atar: “Sen çekilmeseydin ölmezdi.”
+Bu an Valen’in kırılma noktasıdır. Kardeşinin hâlâ orada olduğuna dair son umudu da ölür. Artık mesele Kair’i
+kurtarmak değil, Avar’ın yayılmasını ve daha büyük bir katliamı durdurmaktır.
+Kair’in yenilme sebebi
+Finalde Kair, zekası artmış olmasına rağmen kritik anda eski alışkanlığına döner: fiziksel yeteneğine güvenir ve
+büyüyü yeterince kullanmaz. Valen onu çocukluğundan beri eğittiği için bu açığı bilir. Kılıç ve büyünün
+birleşimiyle, ayrıca hayali uzuv tekniğinin kısa ve görünmez avantajını kullanarak Kair’i yener.
+Son duygu
+Kapanış tam mutlu son değildir. Valen kardeşini kaybeder. Sera ölür. Kair’in sevilen hali geri dönmez. Ancak
+Valen, lütuflar ve Avar taşı üzerine yaptığı çalışmalar sayesinde büyüyü depolama teknolojisinin kapısını aralar.
+Bu bir zafer değil, acı içindeki küçük bir umuttur: insanlık için yeni bir çağ açılır, ama bedeli Valen’in kardeşi olur.
+14. Yazım notları ve sahne fırsatları
+Karakter dili
+
+
+=== PAGE 10 ===
+Lumeran Roman Şablonu - Güncel v3
+Sayfa 10
+
+Valen sevdikleriyle sıcak ve zekice konuşmalı; ama asla laubali olmamalı.
+
+Valen hakareti çoğu zaman önemsemez; emeğine ve disiplinine saygısızlık edilirse tepkisi soğuk ve kesin olur.
+
+Kair’in “Bir gün seni yakalayacağım” cümlesi başta sevgi ve şaka, ortada hırs, finalde tehdit gibi dönmelidir.
+
+Sera Kair’e Valen olmanın zorunlu olmadığını hissettiren karşı ağırlık olmalıdır.
+
+Profesör Valen’in kusurunu teşhis eden ama çözümü zorla dayatmayan bir figür olarak kalmalıdır.
+Büyü dili
+Büyü mantığı sağlam kurulmalı ama anlatım dili modern bilim terimlerinden kaçınmalıdır. Valen bile “atom” veya
+“molekül” demez; bunun yerine havanın sıkılması, sıcaklığın uyandırılması, büyünün akışı, ağırlığın yönü ve
+bedenin düzeni gibi çağın kavramlarıyla düşünür.
+Foreshadowing fırsatları
+
+Valen’in görünmeden büyü yapabilmesi ilk bölümlerde küçük, şüpheli anlarla sezdirilebilir.
+
+Kair’in fiziksel yeteneğine fazla güvenmesi açılışta gösterilmeli; finalde aynı alışkanlık ölümcül açık olur.
+
+Sera’nın “çok iyi olmak zorunda değilsin” fikri roman boyunca yankılanmalı.
+
+Avar kelimesi finale kadar hem lanet hem de lakap olarak gerilim taşımalı.
+
+Profesörün uyarısı, Valen’in finalde yüzleşeceği başarısızlığı önceden haber vermeli.
+
+Valen’in kişisel hakareti umursamaması ama emeğine hakareti cezalandırması erken bir sahnede küçük ölçekte
+gösterilebilir.
+Kaçınılması gerekenler
+
+İlk kitapta rün, sigil, otomatik büyü düzenekleri veya büyülü sanayi kullanılmamalı.
+
+Büyü her sorunu çözen sınırsız bir güç gibi davranmamalı.
+
+İyileştirme mucize gibi kolay olmamalı; bedensel karmaşıklık, acı ve zaman korunmalı.
+
+Telekinezi sıradan bir “her şeyi kaldırma” gücüne dönüşmemeli; itme ve küçük denge bozma daha yaygın olmalı.
+
+Kair bir anda kötüleşmemeli; tatlı üstünlükten sosyal kopuşa ve ahlaki kırılmaya adım adım ilerlemeli.
+
+Valen kusursuz bilge olmamalı; 22 yaşında, çok zeki ama hâlâ genç ve kendine fazla güvenen biri olarak kalmalı.
+Güncel kullanım notu: Bu belge bir çalışma şablonudur. Roman yazımı sırasında sahne sırası, bölüm
+sayısı ve bazı karakter detayları değişebilir; ancak büyü sisteminin mantıksal omurgası ve karakter
+trajedisinin yönü bu kurallara bağlı tutulmalıdır.
+
+

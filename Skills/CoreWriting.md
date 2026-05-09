@@ -21,6 +21,7 @@ Use this skill to keep Lumeran narrative work consistent across chapter drafts a
    - Use existing auxiliary files to preserve continuity, names, tone, and plot state.
    - Update the skill when the user provides new Lumeran style or story rules, and retain those updates unless the user explicitly states otherwise.
    - For prose tone and style, also use `Skills/WritingStyle.md` as the persistent Lumeran writing rule set.
+   - Before any writing, editing, or analysis involving magic, read `Resources/Lumeran Buyu Sistemi.md` and treat it as the current magic-system authority.
 2. Determine whether the request starts a new story, continues an existing story, or revises existing content.
 3. For a new story, create or update `characters.md`, `items.md`, and `index.md` first, then ask the user to confirm the setup before writing chapter prose.
 4. For an existing story, update auxiliary files as needed before or alongside chapter work.
